@@ -1,0 +1,11 @@
+{
+  "name": "后脑上方一米 · ONE METRE ABOVE",
+  "short_name": "后脑上方一米",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#292e2e",
+  "theme_color": "#202626"
+}
+
